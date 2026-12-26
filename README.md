@@ -131,6 +131,16 @@ Designed a data warehousing project to organize retail sales data for analytical
   <a href="https://github.com/Roaa-Mahmoud-H?tab=overview">View my contribution activity</a>
 </p>
 
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Roaa-Mahmoud-H/Roaa-Mahmoud-H/snake-output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Roaa-Mahmoud-H/Roaa-Mahmoud-H/snake-output/github-contribution-grid-snake.svg" />
+    <img width="100%" alt="Animated snake moving through Roaa's GitHub contribution calendar" src="https://raw.githubusercontent.com/Roaa-Mahmoud-H/Roaa-Mahmoud-H/snake-output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
 ## 🎯 Current Focus
 
 - Medical image analysis and advanced segmentation approaches.
