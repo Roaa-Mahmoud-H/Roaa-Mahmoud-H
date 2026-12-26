@@ -1,27 +1,38 @@
-# Hi, I'm Roaa Mahmoud 👋
+<!-- Profile README | Roaa Mahmoud -->
 
-### AI Engineer | Building Intelligent Systems with ML, Deep Learning & Computer Vision
+<div align="center">
+  <img width="100%" alt="Roaa Mahmoud" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101827,55:40356D,100:8B5CF6&amp;height=220&amp;section=header&amp;text=Roaa%20Mahmoud&amp;fontSize=52&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;animation=fadeIn" />
+</div>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Roaa--Mahmoud--H-181717?style=flat-square&logo=github)](https://github.com/Roaa-Mahmoud-H)
-[![Portfolio](https://img.shields.io/badge/Portfolio-View%20My%20Work-6257B8?style=flat-square)](https://roaa-mahmoud-h.github.io/portfolio/)
+<h1 align="center">AI Engineer</h1>
+
+<p align="center">
+  <a href="https://github.com/Roaa-Mahmoud-H">
+    <img alt="Machine Learning | Deep Learning | Computer Vision | Medical Image Analysis | Building Intelligent Systems" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3200&amp;pause=1300&amp;color=8B5CF6&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=50&amp;lines=Machine+Learning;Deep+Learning;Computer+Vision;Medical+Image+Analysis;Building+Intelligent+Systems" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://roaa-mahmoud-h.github.io/portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-7256BE?style=for-the-badge" /></a>
+  <a href="https://github.com/Roaa-Mahmoud-H?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+</p>
 
 ---
 
 ## 🧠 About Me
 
-I'm a Communications & Electronics Engineering student at the Higher Technological Institute (HTI), with two years of self-directed machine learning study and hands-on experience building AI projects.
+I'm Roaa Mahmoud, a Communications & Electronics Engineering student at the Higher Technological Institute (HTI), with two years of self-directed machine learning study and hands-on experience in applied AI.
 
-I enjoy investigating complex problems, developing reproducible machine learning pipelines, and evaluating models with the right metrics. My main interests are computer vision, deep learning, and medical image analysis.
+My focus is on building reliable, reproducible machine learning and deep learning pipelines, from data preparation and model development to evaluation. I'm particularly interested in computer vision and AI applications in medical imaging.
 
-- 🔬 Working on multimodal MRI preprocessing and brain tumor segmentation.
-- 👁️ Exploring object detection, image classification, and transfer learning.
-- 📊 Building predictive models for real-world datasets.
-- ⚙️ Interested in reliable AI workflows, collaborative research, and model deployment.
-- 🎓 Expected graduation: January 2027.
+- **Current work:** multimodal MRI preprocessing and brain tumor segmentation in collaborative research.
+- **Core interests:** object detection, image classification, transfer learning, and predictive modeling.
+- **Engineering mindset:** reproducibility, meaningful metrics, clean code, and collaborative development.
+- **Education:** Communications & Electronics Engineering, HTI — expected graduation January 2027.
 
-## ⚡ Technical Skills
+## ⚡ Technical Stack
 
-**Programming & Tools**
+**Programming & development**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square)
@@ -29,79 +40,115 @@ I enjoy investigating complex problems, developing reproducible machine learning
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-**AI & Data Science**
+**AI, machine learning & computer vision**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-111827?style=flat-square)
+![XGBoost](https://img.shields.io/badge/XGBoost-276DC3?style=flat-square)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-276DC3?style=flat-square)
 
-**Specializations:** Computer Vision · Deep Learning · Machine Learning · Image Segmentation · Object Detection · Data Preprocessing · Model Evaluation
+**Tools & environments**
 
-**Development environments:** Jupyter Notebook · Google Colab · Kaggle · Linux
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
+![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)
+
+| Domain | Technical focus |
+| --- | --- |
+| Machine Learning | Classification, regression, ensemble learning, imbalanced data, evaluation |
+| Deep Learning | Neural networks, CNNs, transfer learning, training and validation |
+| Computer Vision | Image classification, object detection, image segmentation |
+| Data & Engineering | Feature engineering, preprocessing, SQL, data warehousing, Git workflows |
 
 ## 🚀 Featured Projects
 
 ### 🧠 [Brain Tumor 3D AI](https://github.com/Roaa-Mahmoud-H/Brain-Tumor-3D-AI)
-**PyTorch · Medical Imaging · MRI · Segmentation**
 
-- Ongoing collaborative research project using a curated dataset of 600 cases across glioma, meningioma, and metastases.
-- Contributed to multimodal MRI intensity preprocessing, brain-masked normalization, BCE-Dice loss, and 2D training and validation pipelines.
+`PyTorch` · `Medical Imaging` · `MRI` · `Segmentation`
+
+Ongoing team research exploring MRI-based brain tumor segmentation using a curated dataset of 600 cases across glioma, meningioma, and metastases.
+
+- Implemented brain-masked, per-modality intensity normalization.
+- Developed BCE-Dice loss, training and validation loops, and learning-rate scheduling for 2D segmentation.
+- Contributed to reproducible experiments and shared team tooling.
 
 ### 🖼️ [CIFAR-100 Image Classification](https://github.com/Roaa-Mahmoud-H/CIFAR-100-Image-Classification-with-PyTorch)
-**PyTorch · CNNs · Image Classification**
 
-- Explored deep learning architectures for image classification across 100 categories.
-- Trained and evaluated models using validation experiments.
+`PyTorch` · `CNNs` · `Image Classification`
+
+Explored deep learning architectures for a 100-class image classification problem, training and evaluating models through validation experiments.
 
 ### ✍️ [Handwritten Digit Recognition](https://github.com/Roaa-Mahmoud-H/handwritten-digit-recognition-pytorch)
-**PyTorch · Neural Networks · Classification**
 
-- Implemented a multilayer perceptron for recognizing handwritten digits.
-- Evaluated classification performance through training and validation.
+`PyTorch` · `MLP` · `Classification`
+
+Implemented a multilayer perceptron for supervised handwritten digit recognition and assessed classification performance on validation data.
 
 ### 🎬 [Movie Success Prediction](https://github.com/Roaa-Mahmoud-H/Movie-Success-Prediction)
-**Python · Machine Learning · Regression · Classification**
 
-- Investigated movie metadata to model factors associated with movie success.
-- Explored regression and classification approaches.
+`Python` · `Regression` · `Classification`
+
+Investigated relationships between movie metadata and success, exploring both regression and classification formulations.
 
 ### 🏠 [House Price Prediction](https://github.com/Roaa-Mahmoud-H/house-price-prediction)
-**Python · Scikit-learn · Regression**
 
-- Developed a predictive modeling workflow for estimating house prices.
-- Applied preprocessing, feature preparation, and model evaluation.
+`Python` · `Scikit-learn` · `Regression`
+
+Developed a structured-data prediction workflow using preprocessing, feature preparation, and regression model evaluation.
 
 ### 📦 [Retail Sales Data Warehouse](https://github.com/Roaa-Mahmoud-H/Retail-Sales-DWH)
-**SQL · Data Engineering · Analytics**
 
-- Developed a data warehousing project to organize retail sales data for analytical use.
+`SQL` · `Data Engineering` · `Analytics`
 
-### Additional Applied AI Projects
+Designed a data warehousing project to organize retail sales data for analytical use.
 
-- **Traffic Sign Detection & Classification** — YOLO-based localization and ResNet18 classification.
-- **Fraud Detection** — compared logistic regression, random forest, and XGBoost using F1-score and accuracy on imbalanced data.
+### Additional AI Projects
+
+| Project | Technical approach |
+| --- | --- |
+| Traffic Sign Detection & Classification | Two-stage pipeline using YOLO for localization and ResNet18 for classification |
+| Fraud Detection | Compared logistic regression, random forest and XGBoost with F1-score and accuracy on imbalanced data |
+
+<p align="center">
+  <a href="https://github.com/Roaa-Mahmoud-H?tab=repositories"><strong>Explore all repositories</strong></a>
+</p>
 
 ## 📊 GitHub Activity
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Roaa-Mahmoud-H&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/Roaa-Mahmoud-H)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Roaa-Mahmoud-H&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/Roaa-Mahmoud-H?tab=repositories)
+<p align="center">
+  <a href="https://github.com/Roaa-Mahmoud-H">
+    <img width="49%" alt="Roaa's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Roaa-Mahmoud-H&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;title_color=B5A4FF&amp;icon_color=B5A4FF" />
+  </a>
+  <a href="https://github.com/Roaa-Mahmoud-H?tab=repositories">
+    <img width="41%" alt="Top languages across repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Roaa-Mahmoud-H&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;title_color=B5A4FF" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Roaa-Mahmoud-H?tab=overview">View my contribution activity</a>
+</p>
 
 ## 🎯 Current Focus
 
-- Advancing my skills in medical image segmentation and computer vision.
-- Developing robust model training and evaluation pipelines.
-- Studying deep learning architectures, transfer learning, and model deployment.
-- Collaborating on applied AI projects with reproducible workflows.
+- Medical image analysis and advanced segmentation approaches.
+- Robust training, validation, and model evaluation.
+- Computer vision architectures and transfer learning.
+- Reliable AI workflows and model deployment.
 
 ## 🌐 Connect With Me
 
-- **GitHub:** [Roaa-Mahmoud-H](https://github.com/Roaa-Mahmoud-H)
-- **Portfolio:** [AI Engineering Portfolio](https://roaa-mahmoud-h.github.io/portfolio/)
+I'm interested in AI engineering, computer vision, and machine learning opportunities, as well as collaborative applied research.
 
----
+<p align="center">
+  <a href="https://github.com/Roaa-Mahmoud-H"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Roaa%20Mahmoud-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+  <a href="https://roaa-mahmoud-h.github.io/portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-View%20My%20Work-7256BE?style=for-the-badge" /></a>
+</p>
 
-*Curiosity drives my learning. Engineering turns that knowledge into solutions.*
+<p align="center"><em>Learn with curiosity. Build with purpose. Improve through evidence.</em></p>
 
+<p align="center">
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101827,55:40356D,100:8B5CF6&amp;height=100&amp;section=footer" />
+</p>
